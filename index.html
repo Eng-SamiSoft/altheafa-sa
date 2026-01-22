@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title> مؤسسة الضيافه الأصيله لتنظيم الحفلات | تنسيق احترافي للحفلات والمناسبات</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate.css للحركات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Font Awesome للايقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <!-- Google Fonts للخط العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8B4513;
+            --secondary: #D2691E;
+            --accent: #F5DEB3;
+            --dark: #2C1810;
+            --light: #FFF8F0;
+            --gold: #D4AF37;
+        }
+        
+        * {
+            font-family: 'Tajawal', 'Cairo', sans-serif;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: var(--light);
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(44, 24, 16, 0.85) 0%, rgba(139, 69, 19, 0.8) 100%), 
+                        url('images/2-3.jpeg');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            width: 100%;
+        }
+        
+        .hero-content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 800px;
+            margin: 1rem;
+            width: calc(100% - 2rem);
+        }
+        
+        .floating-card {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+        
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, var(--gold), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .arabic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%238b4513' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .scroll-animation {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+        
+        .scroll-animation.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .btn-gold {
+            background: linear-gradient(to right, var(--gold), #B8860B);
+            color: white;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+            display: inline-block;
+        }
+        
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.6);
+        }
+        
+        .btn-brown {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.4);
+            display: inline-block;
+        }
+        
+        .btn-brown:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.6);
+        }
+        
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 12px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+        
+        .contact-bg {
+            background: linear-gradient(135deg, rgba(44, 24, 16, 0.85) 0%, rgba(139, 69, 19, 0.8) 100%), 
+                        url('images/35.jpeg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+        }
+        
+        /* تحسينات للاستجابة على الجوال */
+        @media (max-width: 768px) {
+            .hero-bg {
+                background-attachment: scroll;
+            }
+            
+            .hero-content {
+                padding: 1.5rem;
+                margin: 0.5rem;
+            }
+            
+            .gallery-item img {
+                height: 280px;
+            }
+            
+            h1 {
+                font-size: 2.5rem !important;
+            }
+            
+            .hero-content p {
+                font-size: 1.2rem !important;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .gallery-item img {
+                height: 250px;
+            }
+            
+            .hero-content {
+                padding: 1.25rem;
+            }
+            
+            h1 {
+                font-size: 2rem !important;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .gallery-item img {
+                height: 200px;
+            }
+            
+            .hero-content {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800 w-full max-w-full overflow-x-hidden">
+    
+    <!-- Hero Section -->
+    <section class="hero-bg text-white w-full">
+        <div class="hero-content animate__animated animate__fadeIn">
+            <div class="floating-card inline-block mb-6 md:mb-8">
+                <div class="bg-gradient-to-r from-amber-600/80 to-yellow-700/80 text-white font-bold py-3 px-6 md:py-4 md:px-10 rounded-full text-lg md:text-2xl shadow-xl backdrop-blur-sm">
+                    <i class="fas fa-mug-hot ml-3"></i>
+                     مؤسسة الضيافة الأصيله لتنظيم الحفلات
+                </div>
+            </div>
+            
+            <h1 class="text-3xl md:text-6xl font-bold mb-4 md:mb-6 text-shadow">
+                <span class="gradient-text">ضيافة</span> بمعنى الكلمة
+            </h1>
+            
+            <p class="text-lg md:text-2xl mb-6 md:mb-8 text-gray-200 leading-relaxed">
+                نخبة من القهوجيين والقهوجيات المحترفين بخبرة 20 عاماً<br class="hidden md:block">
+                في تنسيق وتجهيز الحفلات والمناسبات بجميع مناطق المملكة
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 md:space-x-reverse">
+                <a href="tel:+966532035993" class="pulse-animation w-full md:w-auto">
+                    <div class="bg-gradient-to-r from-amber-700 to-amber-900 text-white font-bold py-4 md:py-5 px-6 md:px-8 rounded-full text-lg md:text-xl shadow-2xl flex items-center justify-center md:justify-start">
+                        <i class="fas fa-phone-alt ml-3 text-xl md:text-2xl"></i>
+                        <div class="text-right">
+                            <div class="text-sm md:text-base">اتصل بنا الآن</div>
+                            <div class="text-xl md:text-2xl">+966532035993</div>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="https://wa.me/+966571677312" class="btn-gold text-base md:text-lg py-3 md:py-4 px-5 md:px-6 w-full md:w-auto text-center">
+                    <i class="fab fa-whatsapp ml-2"></i>واتساب
+                </a>
+            </div>
+            
+            <p class="mt-6 md:mt-8 text-amber-200 text-base md:text-lg">
+                <i class="fas fa-clock ml-2"></i>خدمة 24 ساعة طوال أيام الأسبوع
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Sections -->
+    <section class="py-12 md:py-20 bg-gradient-to-b from-[#FFF8F0] to-white arabic-pattern w-full">
+        <div class="container mx-auto px-3 md:px-4">
+            
+            <!-- Section 1: قهوجيين صبابين رجال -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">قهوجيين وصبابين رجال</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        فريق من القهوجيين المحترفين بخبرة طويلة في تقديم القهوة العربية بأصالة واحترافية
+                        للحفلات والمناسبات الرجالية. نضمن لكم خدمة راقية تعكس التراث الأصيل مع اللمسة العصرية.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/2-1.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-2.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-3.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-4.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-5.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-6.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-7.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/2-8.jpeg" alt="قهوجيين صبابين رجال">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: الكراسي -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">كراسي فاخرة</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        مجموعة واسعة من الكراسي الفاخرة بجميع الأنواع والألوان. كراسي ملكية، كراسي ذهبية، 
+                        كراسي شفافة، وكراسي بتلابيس متعددة الألوان. نضمن لكم الراحة والأناقة في كل مقعد.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/1-1.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-2.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-3.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-4.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-5.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-6.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-7.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-8.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-9.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-10.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-11.jpeg" alt="كراسي فاخرة">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/1-12.jpeg" alt="كراسي فاخرة">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 3: الخيام -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">خيام ومناظر</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        خيام عربية أصيلة، خيام أوروبية، مخيمات شعبية، وخيام بيت شعر. نوفر جميع أنواع 
+                        الخيام والمناظر التراثية والعصرية التي تناسب جميع الأذواق والمناسبات.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/3-1.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-2.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-3.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-4.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-5.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-6.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-7.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-8.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-9.jpeg" alt="خيام ومناظر">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/3-10.jpeg" alt="خيام ومناظر">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 4: طاولات الطعام -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">طاولات طعام</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        طاولات طعام مستطيلة ومدورة بجميع المقاسات، مع مفرش وزل عالي الجودة. 
+                        طاولات شاي فاخرة وجلسات شعبية مزينة بديكورات تراثية تضيف لمسة من الأصالة.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/4-1.jpeg" alt="طاولات طعام">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/4-2.jpeg" alt="طاولات طعام">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/4-3.jpeg" alt="طاولات طعام">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/4-4.jpeg" alt="طاولات طعام">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 5: السجادات والزينات -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">سجادات وزينات</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        سجادات فاخرة، زينات ملكية، ديكورات تراثية، وزينات عصرية. نقدم كل ما يلزم 
+                        لتزيين حفلتك بأجمل الديكورات التي تعكس ذوقك الرفيع.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/5-1.jpeg" alt="سجادات وزينات">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/5-2.jpeg" alt="سجادات وزينات">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/5-3.jpeg" alt="سجادات وزينات">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/5-4.jpeg" alt="سجادات وزينات">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/5-5.jpeg" alt="سجادات وزينات">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 6: قهوجيات نساء -->
+            <div class="mb-12 md:mb-20 scroll-animation">
+                <div class="text-center mb-8 md:mb-12">
+                    <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">قهوجيات نساء</h2>
+                    <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+                        قهوجيات  محترفات مدربات على أعلى مستوى من الخبرة في الضيافة وتقديم القهوة 
+                        للحفلات النسائية. نضمن خدمة راقية تناسب جميع المناسبات النسائية الخاصة.
+                    </p>
+                </div>
+                
+                <!-- عرض متجاوب للصور -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                    <div class="gallery-item">
+                        <img src="images/6-1.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-2.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-3.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-4.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-5.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-6.jpeg" alt="قهوجيات نساء">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/6-7.jpeg" alt="قهوجيات نساء">
+                    </div>
+                </div>
+                
+                <div class="mt-6 md:mt-8">
+                    <div class="contact-bg rounded-2xl shadow-xl p-4 flex flex-col justify-center items-center text-white text-center hover-lift">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 w-full">
+                            <div class="space-y-4">
+                                <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                                </a>
+                                <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                    <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Gallery Section -->
+    <section id="about" class="py-12 md:py-20 bg-white scroll-animation w-full">
+        <div class="container mx-auto px-3 md:px-4">
+            <div class="text-center mb-8 md:mb-16">
+                <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">معرض أعمالنا</h2>
+                <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">خبرة 20 عاماً في تنسيق الحفلات والمناسبات مع أكثر من 1000 مناسبة ناجحة في جميع مناطق المملكة</p>
+            </div>
+            
+            <!-- معرض الأعمال - تم إعادته كما كان سابقا (6 أعمدة) -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-4 mb-8 md:mb-16">
+                <!-- Gallery items -->
+                <div class="gallery-item">
+                    <img src="images/2-1.jpeg" alt="عمل 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-2.jpeg" alt="عمل 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-3.jpeg" alt="عمل 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-4.jpeg" alt="عمل 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-5.jpeg" alt="عمل 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-6.jpeg" alt="عمل 6">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-7.jpeg" alt="عمل 7">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2-8.jpeg" alt="عمل 8">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-1.jpeg" alt="عمل 9">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-2.jpeg" alt="عمل 10">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-3.jpeg" alt="عمل 11">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-4.jpeg" alt="عمل 12">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-5.jpeg" alt="عمل 13">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-6.jpeg" alt="عمل 14">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-7.jpeg" alt="عمل 15">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-8.jpeg" alt="عمل 16">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-9.jpeg" alt="عمل 17">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-10.jpeg" alt="عمل 18">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-11.jpeg" alt="عمل 19">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1-12.jpeg" alt="عمل 20">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-1.jpeg" alt="عمل 21">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-2.jpeg" alt="عمل 22">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-3.jpeg" alt="عمل 23">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-4.jpeg" alt="عمل 24">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-5.jpeg" alt="عمل 25">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-6.jpeg" alt="عمل 26">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-7.jpeg" alt="عمل 27">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-8.jpeg" alt="عمل 28">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-9.jpeg" alt="عمل 29">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3-10.jpeg" alt="عمل 30">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4-1.jpeg" alt="عمل 31">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4-2.jpeg" alt="عمل 32">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4-3.jpeg" alt="عمل 33">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4-4.jpeg" alt="عمل 34">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5-1.jpeg" alt="عمل 35">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5-2.jpeg" alt="عمل 36">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5-3.jpeg" alt="عمل 37">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5-4.jpeg" alt="عمل 38">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5-5.jpeg" alt="عمل 39">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-1.jpeg" alt="عمل 40">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-2.jpeg" alt="عمل 41">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-3.jpeg" alt="عمل 42">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-4.jpeg" alt="عمل 43">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-5.jpeg" alt="عمل 44">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-6.jpeg" alt="عمل 45">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6-7.jpeg" alt="عمل 46">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-12 md:py-20 bg-gradient-to-b from-amber-50 to-white scroll-animation w-full">
+        <div class="container mx-auto px-3 md:px-4">
+            <div class="text-center mb-8 md:mb-16">
+                <h2 class="text-2xl md:text-4xl font-bold mb-3 md:mb-4 gradient-text">تواصل معنا الآن</h2>
+                <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-2">نحن جاهزون لتجهيز وتنسيق حفلتك بأعلى مستويات الاحترافية</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
+                <!-- Contact Info -->
+                <div class="bg-white rounded-2xl shadow-xl p-6 md:p-8 hover-lift">
+                    <h3 class="text-xl md:text-2xl font-bold mb-4 md:mb-6 text-[#8B4513] border-b pb-3">معلومات التواصل</h3>
+                    
+                    <div class="space-y-4 md:space-y-6">
+                        <!-- Phone -->
+                        <div class="flex items-center p-4 bg-amber-50 rounded-xl">
+                            <div class="bg-amber-100 text-amber-800 p-3 md:p-4 rounded-full ml-3 md:ml-4">
+                                <i class="fas fa-phone-alt text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="text-right">
+                                <h4 class="font-bold text-lg md:text-xl mb-1">اتصل بنا</h4>
+                                <p class="text-gray-600 text-sm md:text-base mb-2">خدمة العملاء على مدار الساعة</p>
+                                <a href="tel:+966532035993" class="text-amber-700 font-bold text-xl md:text-2xl hover:text-amber-900 transition-colors">+966532035993</a>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div class="flex items-center p-4 bg-green-50 rounded-xl">
+                            <div class="bg-green-100 text-green-800 p-3 md:p-4 rounded-full ml-3 md:ml-4">
+                                <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="text-right">
+                                <h4 class="font-bold text-lg md:text-xl mb-1">واتساب</h4>
+                                <p class="text-gray-600 text-sm md:text-base mb-2">للتواصل المباشر والاستفسارات</p>
+                                <a href="https://wa.me/+966571677312" class="text-green-700 font-bold text-xl md:text-2xl hover:text-green-900 transition-colors">0571677312</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Location -->
+                        <div class="flex items-start p-4 bg-blue-50 rounded-xl">
+                            <div class="bg-blue-100 text-blue-800 p-3 md:p-4 rounded-full ml-3 md:ml-4">
+                                <i class="fas fa-map-marker-alt text-xl md:text-2xl"></i>
+                            </div>
+                            <div class="text-right">
+                                <h4 class="font-bold text-lg md:text-xl mb-1">المناطق التي نخدمها</h4>
+                                <p class="text-gray-600 text-sm md:text-base mb-2">جميع مناطق المملكة العربية السعودية</p>
+                                <div class="flex flex-wrap gap-2 mt-2 justify-end">
+                                    <span class="bg-amber-100 text-amber-800 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm">الدمام</span>
+                                    <span class="bg-amber-100 text-amber-800 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm">الخبر</span>
+                                    <span class="bg-amber-100 text-amber-800 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm">مكة</span>
+                                    <span class="bg-amber-100 text-amber-800 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm">الرياض</span>
+                                    <span class="bg-amber-100 text-amber-800 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm">جدة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Image Section -->
+                <div class="contact-bg rounded-2xl shadow-xl p-6 md:p-8 flex flex-col justify-center items-center text-white text-center hover-lift">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 md:p-8 border border-white/20 w-full">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-3 md:mb-4">جاهزون لخدمتك</h3>
+                        <p class="text-lg md:text-xl mb-6 md:mb-8">نحن هنا لنجعل مناسبتك لا تنسى بأفضل خدمة في مؤسسة الضيافه الأصيله لتنظيم الحفلات </p>
+                        <div class="space-y-4">
+                            <a href="tel:+966532035993" class="btn-gold block w-full text-lg md:text-xl py-3 md:py-4">
+                                <i class="fas fa-phone-alt ml-2"></i>اتصل بنا الآن
+                            </a>
+                            <a href="https://wa.me/+966571677312" class="btn-brown block w-full text-lg md:text-xl py-3 md:py-4">
+                                <i class="fab fa-whatsapp ml-2"></i>راسلنا على واتساب
+                            </a>
+                        </div>
+                        <p class="mt-4 md:mt-6 text-amber-200 text-sm md:text-base">نحن متواجدون على مدار الساعة لخدمتك</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-amber-900 to-amber-950 text-white py-6 md:py-8 w-full">
+        <div class="container mx-auto px-3 md:px-4">
+            <div class="text-center">
+                <p class="text-sm md:text-base">&copy; <span data-current-year></span>   مؤسسة الضيافة الأصيله لتنظيم الحفلات - تنسيق احترافي للحفلات والمناسبات - جميع الحقوق محفوظة.</p>
+                <p class="text-amber-300 mt-2 text-sm md:text-base"> 
+                     <a href="https://wa.me/+966536856532" class="hover:text-amber-100">
+                                <i class="fab fa-whatsapp ml-2"></i>تصميم وتطوير المهندس / سامي أحمد
+                      </a> 
+                 </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/0571677312" 
+       class="fixed bottom-4 left-4 md:bottom-6 md:left-6 bg-green-500 text-white w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition-colors z-40 pulse-animation">
+        <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" 
+            class="fixed bottom-4 right-4 md:bottom-6 md:right-6 bg-[#8B4513] text-white w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-[#D2691E] transition-colors z-40 hidden">
+        <i class="fas fa-chevron-up text-lg md:text-xl"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // Back to Top Button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Scroll Animations
+        const scrollElements = document.querySelectorAll('.scroll-animation');
+        
+        const elementInView = (el, dividend = 1) => {
+            const elementTop = el.getBoundingClientRect().top;
+            return (
+                elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend
+            );
+        };
+        
+        const displayScrollElement = (element) => {
+            element.classList.add('visible');
+        };
+        
+        const handleScrollAnimation = () => {
+            scrollElements.forEach((el) => {
+                if (elementInView(el, 1.25)) {
+                    displayScrollElement(el);
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', () => {
+            handleScrollAnimation();
+        });
+        
+        // Initialize scroll animation on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            handleScrollAnimation();
+        });
+
+         // تحديث جميع العناصر التي تحتوي على data-current-year
+        document.querySelectorAll('[data-current-year]').forEach(element => {
+            element.textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
